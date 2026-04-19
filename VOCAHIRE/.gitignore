@@ -1,0 +1,34 @@
+# Environment & secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# User data (runtime-generated)
+users/*/
+data/logs/*.json
+data/recordings/*.wav
+
+# Keep placeholder files
+!users/.gitkeep
+!data/logs/.gitkeep
+!data/recordings/.gitkeep
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Binaries
+*.exe

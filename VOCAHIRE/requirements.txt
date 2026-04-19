@@ -1,0 +1,9 @@
+openai>=0.28.0
+python-dotenv>=1.0.0
+PyMuPDF>=1.23.0
+webrtcvad>=2.0.10
+pyaudio>=0.2.14
+soundfile>=0.12.1
+pyttsx3>=2.90
+requests>=2.31.0
+numpy>=1.24.0
